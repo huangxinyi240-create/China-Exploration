@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pioneer of China adventure tours since 1996. Tailor-made private customized tours, MICE events, trekking, overland and education tours in all China.">
+<title>China Exploration — China Adventure Tours & Travel Service</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --blue-dark: #042c53;
+  --blue-mid: #185FA5;
+  --blue: #1a7fc1;
+  --blue-light: #378ADD;
+  --blue-pale: #B5D4F4;
+  --blue-bg: #E6F1FB;
+  --white: #ffffff;
+  --gray-100: #f5f6f8;
+  --gray-200: #e8eaed;
+  --gray-400: #9aa0a9;
+  --gray-600: #5f6368;
+  --gray-800: #2c2e33;
+  --text: #1a1c20;
+  --border: rgba(0,0,0,0.1);
+}
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--white); font-size: 15px; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+button { cursor: pointer; font-family: 'DM Sans', sans-serif; }
+
+/* LANGUAGE */
+.t { display: none; }
+body.en .t-en { display: contents; }
+body.es .t-es { display: contents; }
+body.ru .t-ru { display: contents; }
+body.en .t-en.b, body.es .t-es.b, body.ru .t-ru.b { display: block; }
+body.en .t-en.i, body.es .t-es.i, body.ru .t-ru.i { display: inline; }
+body.en .t-en.f, body.es .t-es.f, body.ru .t-ru.f { display: flex; }
+
+/* TOPBAR */
+.topbar { background: var(--blue-dark); color: rgba(255,255,255,0.75); font-size: 12px; padding: 6px 2rem; display: flex; justify-content: space-between; align-items: center; }
+.topbar-right { display: flex; gap: 8px; align-items: center; }
+.lang-btn { background: transparent; border: 1px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.7); padding: 3px 10px; border-radius: 4px; font-size: 11px; letter-spacing: 0.04em; transition: all 0.15s; }
+.lang-btn:hover, .lang-btn.active { background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.5); }
+
+/* NAVBAR */
+.navbar { position: sticky; top: 0; z-index: 100; background: white; border-bottom: 1px solid var(--border); box-shadow: 0 1px 6px rgba(0,0,0,0.06); }
+.nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 2rem; display: flex; align-items: center; height: 64px; gap: 0; }
+.logo { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; white-space: nowrap; color: var(--blue-dark); margin-right: 1.5rem; }
+.logo span { color: var(--blue); }
+.nav-menu { display: flex; gap: 0; list-style: none; flex: 1; }
+.nav-item { position: relative; }
+.nav-link { display: block; padding: 0 13px; height: 64px; line-height: 64px; font-size: 13px; font-weight: 500; color: var(--gray-800); white-space: nowrap; border-bottom: 2px solid transparent; transition: color 0.15s, border-color 0.15s; }
+.nav-link:hover, .nav-item:hover .nav-link { color: var(--blue); border-bottom-color: var(--blue); }
+.dropdown { display: none; position: absolute; top: 100%; left: 0; background: white; border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.12); min-width: 210px; padding: 8px 0; z-index: 200; }
+.nav-item:hover .dropdown { display: block; }
+.dropdown a { display: block; padding: 8px 18px; font-size: 13px; color: var(--gray-800); transition: background 0.1s, color 0.1s; }
+.dropdown a:hover { background: var(--blue-bg); color: var(--blue); }
+.dropdown.wide { display: none; min-width: 560px; }
+.nav-item:hover .dropdown.wide { display: grid; grid-template-columns: repeat(3,1fr); }
+.dropdown-section { padding: 12px 16px; }
+.dropdown-section h4 { font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gray-400); margin-bottom: 8px; }
+.dropdown-section a { padding: 5px 0; font-size: 13px; }
+.nav-cta { background: var(--blue); color: white; border: none; padding: 9px 18px; border-radius: 6px; font-size: 13px; font-weight: 500; white-space: nowrap; margin-left: auto; transition: background 0.15s; }
+.nav-cta:hover { background: var(--blue-mid); }
+
+/* HERO */
+.hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; }
+.hero-left { background: var(--blue-dark); padding: 4rem 3rem; display: flex; flex-direction: column; justify-content: center; }
+.eyebrow { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--blue-pale); margin-bottom: 1rem; }
+.hero-title { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.15; color: white; margin-bottom: 1.2rem; }
+.hero-title em { color: #85B7EB; font-style: normal; }
+.hero-sub { font-size: 15px; color: rgba(255,255,255,0.65); line-height: 1.75; margin-bottom: 2rem; max-width: 380px; }
+.hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-primary { background: var(--blue); color: white; border: none; padding: 12px 24px; border-radius: 6px; font-size: 14px; font-weight: 500; transition: background 0.15s; }
+.btn-primary:hover { background: var(--blue-mid); }
+.btn-outline { background: transparent; color: white; border: 1px solid rgba(255,255,255,0.4); padding: 12px 24px; border-radius: 6px; font-size: 14px; font-weight: 500; transition: background 0.15s; }
+.btn-outline:hover { background: rgba(255,255,255,0.1); }
+.hero-right { position: relative; background: var(--blue-mid); overflow: hidden; }
+.hero-bg { position: absolute; inset: 0; background: url('https://www.chinaexploration.com/uploads/allimg/251208/29-25120QST1D5.jpg') center/cover; opacity: 0.5; }
+.hero-stats { position: absolute; bottom: 2rem; left: 2rem; right: 2rem; background: rgba(4,44,83,0.88); border: 1px solid rgba(133,183,235,0.25); border-radius: 10px; padding: 16px 20px; display: flex; }
+.stat { flex: 1; text-align: center; border-right: 1px solid rgba(255,255,255,0.1); padding: 0 8px; }
+.stat:last-child { border-right: none; }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 26px; color: #85B7EB; display: block; line-height: 1.1; }
+.stat-label { font-size: 11px; color: rgba(255,255,255,0.55); margin-top: 2px; display: block; }
+
+/* FEATURE STRIP */
+.feature-strip { display: grid; grid-template-columns: repeat(4,1fr); border-bottom: 1px solid var(--border); }
+.feature-item { padding: 1.2rem 1.4rem; border-right: 1px solid var(--border); display: flex; align-items: center; gap: 12px; }
+.feature-item:last-child { border-right: none; }
+.feature-icon { width: 36px; height: 36px; background: var(--blue-bg); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.feature-icon svg { width: 18px; height: 18px; stroke: var(--blue-mid); fill: none; stroke-width: 1.8; }
+.feature-title { font-size: 13px; font-weight: 500; color: var(--gray-800); }
+.feature-sub { font-size: 11px; color: var(--gray-400); margin-top: 1px; }
+
+/* SEARCH */
+.search-bar { background: white; border-bottom: 1px solid var(--border); padding: 1.2rem 2rem; }
+.search-inner { max-width: 1200px; margin: 0 auto; display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
+.search-group { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 140px; }
+.search-group label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-400); }
+.search-group select { border: 1px solid var(--gray-200); border-radius: 6px; padding: 9px 12px; font-size: 13px; font-family: 'DM Sans',sans-serif; color: var(--text); background: white; outline: none; }
+.search-group select:focus { border-color: var(--blue); }
+.search-btn { background: var(--blue); color: white; border: none; padding: 10px 24px; border-radius: 6px; font-size: 13px; font-weight: 500; height: 38px; }
+.search-btn:hover { background: var(--blue-mid); }
+
+/* SECTION */
+.section { padding: 3rem 2rem; max-width: 1200px; margin: 0 auto; }
+.section-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--blue); margin-bottom: 6px; }
+.section-title { font-family: 'Playfair Display', serif; font-size: 28px; color: var(--gray-800); margin-bottom: 1.5rem; }
+
+/* TOURS */
+.tours-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; margin-bottom: 1.5rem; }
+.tour-card { border-radius: 10px; border: 1px solid var(--border); overflow: hidden; background: white; transition: box-shadow 0.2s, transform 0.2s; }
+.tour-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.1); transform: translateY(-2px); }
+.tour-img { height: 180px; background-size: cover; background-position: center; position: relative; }
+.tour-tag { position: absolute; top: 12px; left: 12px; background: rgba(4,44,83,0.85); color: var(--blue-pale); font-size: 10px; padding: 4px 10px; border-radius: 4px; letter-spacing: 0.06em; text-transform: uppercase; }
+.tour-body { padding: 14px 16px; }
+.tour-name { font-weight: 500; font-size: 15px; margin-bottom: 6px; color: var(--gray-800); }
+.tour-desc { font-size: 12px; color: var(--gray-600); line-height: 1.5; margin-bottom: 10px; }
+.tour-footer { display: flex; justify-content: space-between; align-items: center; }
+.tour-duration { font-size: 12px; color: var(--gray-400); }
+.tour-price { color: var(--blue-mid); font-weight: 500; font-size: 14px; }
+.view-all { display: inline-flex; align-items: center; gap: 6px; color: var(--blue); font-size: 14px; font-weight: 500; border: 1px solid var(--blue); padding: 9px 20px; border-radius: 6px; transition: background 0.15s, color 0.15s; }
+.view-all:hover { background: var(--blue); color: white; }
+
+/* ADVENTURE */
+.adventure-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+.adv-card { border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: white; transition: box-shadow 0.2s; }
+.adv-card:hover { box-shadow: 0 6px 20px rgba(0,0,0,0.1); }
+.adv-img { height: 120px; background-size: cover; background-position: center; }
+.adv-body { padding: 12px 14px; }
+.adv-name { font-size: 13px; font-weight: 500; color: var(--gray-800); margin-bottom: 4px; }
+.adv-sub { font-size: 11px; color: var(--gray-400); }
+
+/* DESTINATIONS */
+.dest-grid { display: grid; grid-template-columns: repeat(6,1fr); gap: 10px; }
+.dest-chip { background: white; border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; font-size: 12px; text-align: center; color: var(--gray-800); transition: background 0.15s, color 0.15s, border-color 0.15s; }
+.dest-chip:hover { background: var(--blue-bg); color: var(--blue); border-color: var(--blue-pale); }
+
+/* MICE */
+.mice-section { background: var(--blue-dark); padding: 3.5rem 2rem; }
+.mice-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+.mice-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--blue-pale); margin-bottom: 8px; }
+.mice-title { font-family: 'Playfair Display', serif; font-size: 28px; color: white; margin-bottom: 1rem; }
+.mice-sub { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.75; margin-bottom: 1.5rem; }
+.mice-features { display: flex; flex-direction: column; gap: 10px; margin-bottom: 1.5rem; }
+.mice-feature { display: flex; align-items: center; gap: 10px; font-size: 14px; color: rgba(255,255,255,0.85); }
+.mice-dot { width: 6px; height: 6px; background: var(--blue-pale); border-radius: 50%; flex-shrink: 0; }
+.mice-cards-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.mice-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(133,183,235,0.2); border-radius: 8px; padding: 16px; text-align: center; }
+.mice-card svg { width: 28px; height: 28px; stroke: var(--blue-pale); fill: none; stroke-width: 1.5; margin: 0 auto 8px; display: block; }
+.mice-card-label { font-size: 13px; color: rgba(255,255,255,0.65); }
+
+/* WHY */
+.why-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
+.why-card { border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; background: white; }
+.why-num { font-family: 'Playfair Display', serif; font-size: 32px; color: var(--blue-bg); line-height: 1; margin-bottom: 8px; }
+.why-title { font-size: 14px; font-weight: 500; color: var(--gray-800); margin-bottom: 6px; }
+.why-text { font-size: 13px; color: var(--gray-600); line-height: 1.65; }
+
+/* ABOUT */
+.about-section { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; max-width: 1200px; margin: 0 auto; padding: 3rem 2rem; }
+.about-img-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.about-img { border-radius: 8px; height: 160px; background-size: cover; background-position: center; }
+.about-img.tall { height: 330px; grid-row: span 2; }
+.about-awards { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1.2rem; }
+.award-badge { background: var(--blue-bg); color: var(--blue-mid); font-size: 11px; padding: 4px 10px; border-radius: 4px; font-weight: 500; }
+
+/* TESTIMONIALS */
+.testi-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 20px; }
+.testi-card { background: white; border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+.testi-stars { color: #f59e0b; font-size: 14px; margin-bottom: 10px; }
+.testi-text { font-size: 14px; color: var(--gray-600); line-height: 1.75; margin-bottom: 1rem; font-style: italic; }
+.testi-author { font-size: 13px; font-weight: 500; color: var(--gray-800); }
+.testi-from { font-size: 12px; color: var(--gray-400); }
+
+/* GUIDE */
+.guide-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+.guide-card { border: 1px solid var(--border); border-radius: 10px; padding: 1.2rem; background: white; display: flex; align-items: flex-start; gap: 12px; transition: box-shadow 0.15s; }
+.guide-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+.guide-icon { width: 36px; height: 36px; background: var(--blue-bg); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.guide-icon svg { width: 18px; height: 18px; stroke: var(--blue-mid); fill: none; stroke-width: 1.8; }
+.guide-name { font-size: 13px; font-weight: 500; color: var(--gray-800); margin-bottom: 3px; }
+.guide-sub { font-size: 11px; color: var(--gray-400); }
+
+/* CONTACT */
+.contact-section { display: grid; grid-template-columns: 1fr 1.5fr; gap: 3rem; max-width: 1200px; margin: 0 auto; padding: 3rem 2rem; }
+.contact-info h2 { font-family: 'Playfair Display', serif; font-size: 26px; margin-bottom: 1rem; }
+.contact-info p { font-size: 14px; color: var(--gray-600); line-height: 1.75; margin-bottom: 1.5rem; }
+.contact-detail { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 14px; color: var(--gray-600); }
+.contact-detail svg { width: 18px; height: 18px; stroke: var(--blue); fill: none; stroke-width: 1.8; flex-shrink: 0; margin-top: 2px; }
+.contact-form { display: flex; flex-direction: column; gap: 14px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form-group { display: flex; flex-direction: column; gap: 5px; }
+.form-group label { font-size: 12px; font-weight: 500; color: var(--gray-600); }
+.form-group input, .form-group select, .form-group textarea { border: 1px solid var(--gray-200); border-radius: 6px; padding: 10px 12px; font-size: 14px; font-family: 'DM Sans',sans-serif; color: var(--text); background: white; outline: none; transition: border-color 0.15s; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--blue); }
+.form-group textarea { resize: vertical; min-height: 100px; }
+.form-submit { background: var(--blue); color: white; border: none; padding: 12px 28px; border-radius: 6px; font-size: 14px; font-weight: 500; align-self: flex-start; transition: background 0.15s; }
+.form-submit:hover { background: var(--blue-mid); }
+
+/* FOOTER */
+footer { background: var(--blue-dark); color: rgba(255,255,255,0.7); padding: 3rem 2rem 1.5rem; }
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2.5rem; margin-bottom: 2.5rem; }
+.footer-brand p { font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.55); margin-top: 1rem; }
+.footer-social { display: flex; gap: 10px; margin-top: 1rem; }
+.social-btn { width: 32px; height: 32px; border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.6); font-size: 12px; transition: background 0.15s; }
+.social-btn:hover { background: rgba(255,255,255,0.1); color: white; }
+.footer-col h4 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.35); margin-bottom: 1rem; }
+.footer-col a { display: block; font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 7px; transition: color 0.15s; }
+.footer-col a:hover { color: white; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.2rem; display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: rgba(255,255,255,0.35); flex-wrap: wrap; gap: 8px; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-right { min-height: 280px; }
+  .tours-grid { grid-template-columns: repeat(2,1fr); }
+  .adventure-grid { grid-template-columns: repeat(2,1fr); }
+  .dest-grid { grid-template-columns: repeat(3,1fr); }
+  .why-grid { grid-template-columns: repeat(2,1fr); }
+  .about-section, .mice-inner, .contact-section { grid-template-columns: 1fr; }
+  .testi-grid { grid-template-columns: 1fr; }
+  .guide-grid { grid-template-columns: repeat(2,1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .nav-menu { display: none; }
+  .hero-title { font-size: 30px; }
+}
+@media (max-width: 600px) {
+  .tours-grid, .adventure-grid, .dest-grid, .why-grid, .guide-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .feature-strip { grid-template-columns: repeat(2,1fr); }
+}
+</style>
+</head>
+<body class="en">
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <span>📞 +86-28-86270775 &nbsp;|&nbsp; ✉ info@chinaexploration.com &nbsp;|&nbsp;
+    <span class="t t-en i">Mon–Sat 9:00AM–6:00PM (GMT+8)</span>
+    <span class="t t-es i">Lun–Sáb 9:00–18:00 (GMT+8)</span>
+    <span class="t t-ru i">Пн–Сб 9:00–18:00 (GMT+8)</span>
+  </span>
+  <div class="topbar-right">
+    <button class="lang-btn active" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" onclick="setLang('es')">ES</button>
+    <button class="lang-btn" onclick="setLang('ru')">РУ</button>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <div class="logo">China <span>Exploration</span></div>
+    <ul class="nav-menu">
+
+      <li class="nav-item">
+        <a class="nav-link" href="#tours">
+          <span class="t t-en i">China Tours ▾</span>
+          <span class="t t-es i">Tours por China ▾</span>
+          <span class="t t-ru i">Туры по Китаю ▾</span>
+        </a>
+        <div class="dropdown">
+          <a href="https://chinaexploration.com/top-10-tours/" target="_blank">
+            <span class="t t-en i">Top 10 China Tours</span>
+            <span class="t t-es i">Top 10 Tours por China</span>
+            <span class="t t-ru i">Топ-10 туров по Китаю</span>
+          </a>
+          <a href="https://chinaexploration.com/Customized-Tour/" target="_blank">
+            <span class="t t-en i">Classic China Tours</span>
+            <span class="t t-es i">Tours Clásicos por China</span>
+            <span class="t t-ru i">Классические туры</span>
+          </a>
+          <a href="https://chinaexploration.com/YangtzeCruise/" target="_blank">
+            <span class="t t-en i">Yangtze Cruise Tours</span>
+            <span class="t t-es i">Crucero por el Yangtsé</span>
+            <span class="t t-ru i">Круиз по Янцзы</span>
+          </a>
+          <a href="https://chinaexploration.com/Join_Group_Tours/" target="_blank">
+            <span class="t t-en i">Join-in Group Tours</span>
+            <span class="t t-es i">Tours en Grupo</span>
+            <span class="t t-ru i">Групповые туры</span>
+          </a>
+          <a href="https://chinaexploration.com/short-stay-tours/" target="_blank">
+            <span class="t t-en i">Short Stay Tours</span>
+            <span class="t t-es i">Tours de Corta Estancia</span>
+            <span class="t t-ru i">Краткосрочные туры</span>
+          </a>
+          <a href="https://chinaexploration.com/family-tours/" target="_blank">
+            <span class="t t-en i">Family Tours</span>
+            <span class="t t-es i">Tours Familiares</span>
+            <span class="t t-ru i">Семейные туры</span>
+          </a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#adventure">
+          <span class="t t-en i">Adventure ▾</span>
+          <span class="t t-es i">Aventura ▾</span>
+          <span class="t t-ru i">Приключения ▾</span>
+        </a>
+        <div class="dropdown">
+          <a href="https://chinaexploration.com/Overland/" target="_blank">
+            <span class="t t-en i">Overland Off-road Tours</span>
+            <span class="t t-es i">Tours Todoterreno</span>
+            <span class="t t-ru i">Внедорожные туры</span>
+          </a>
+          <a href="https://chinaexploration.com/CulturalExploration/" target="_blank">
+            <span class="t t-en i">Culture & Folklore Tours</span>
+            <span class="t t-es i">Tours de Cultura y Folclore</span>
+            <span class="t t-ru i">Культурные туры</span>
+          </a>
+          <a href="https://chinaexploration.com/Wildlife/" target="_blank">
+            <span class="t t-en i">Wildlife Exploration</span>
+            <span class="t t-es i">Exploración de Fauna</span>
+            <span class="t t-ru i">Дикая природа</span>
+          </a>
+          <a href="https://chinaexploration.com/Trekking/" target="_blank">
+            <span class="t t-en i">Trekking & Hiking</span>
+            <span class="t t-es i">Trekking y Senderismo</span>
+            <span class="t t-ru i">Треккинг и походы</span>
+          </a>
+          <a href="https://chinaexploration.com/China-Ecotour/" target="_blank">
+            <span class="t t-en i">Eco-Tour</span>
+            <span class="t t-es i">Ecoturismo</span>
+            <span class="t t-ru i">Экотуризм</span>
+          </a>
+          <a href="https://chinaexploration.com/china-business-travel/" target="_blank">
+            <span class="t t-en i">M.I.C.E. & Events</span>
+            <span class="t t-es i">Eventos y Congresos</span>
+            <span class="t t-ru i">MICE и мероприятия</span>
+          </a>
+          <a href="https://chinaexploration.com/Adventure_Tours/School_and_Education_Tours/" target="_blank">
+            <span class="t t-en i">School & Education Tours</span>
+            <span class="t t-es i">Tours Educativos</span>
+            <span class="t t-ru i">Образовательные туры</span>
+          </a>
+          <a href="https://chinaexploration.com/Adventure_Tours/China_Honeymoon_Tour/" target="_blank">
+            <span class="t t-en i">Honeymoon Tours</span>
+            <span class="t t-es i">Viajes de Luna de Miel</span>
+            <span class="t t-ru i">Туры для молодожёнов</span>
+          </a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#destinations">
+          <span class="t t-en i">Destinations ▾</span>
+          <span class="t t-es i">Destinos ▾</span>
+          <span class="t t-ru i">Направления ▾</span>
+        </a>
+        <div class="dropdown wide">
+          <div class="dropdown-section">
+            <h4><span class="t t-en i">Popular</span><span class="t t-es i">Populares</span><span class="t t-ru i">Популярные</span></h4>
+            <a href="https://chinaexploration.com/Beijing-Tours/" target="_blank">Beijing</a>
+            <a href="https://chinaexploration.com/Shanghai-Tour/" target="_blank">Shanghai</a>
+            <a href="https://chinaexploration.com/chengdu-tour/" target="_blank">Chengdu</a>
+            <a href="https://chinaexploration.com/Tibet-Tours/" target="_blank">Tibet / Lhasa</a>
+            <a href="https://chinaexploration.com/guilin-tours/" target="_blank">Guilin</a>
+            <a href="https://chinaexploration.com/Zhangjiajie-Tours/" target="_blank">Zhangjiajie</a>
+          </div>
+          <div class="dropdown-section">
+            <h4><span class="t t-en i">Southwest</span><span class="t t-es i">Suroeste</span><span class="t t-ru i">Юго-запад</span></h4>
+            <a href="https://chinaexploration.com/chongqing-tours/" target="_blank">Chongqing</a>
+            <a href="https://chinaexploration.com/lijiang-tours/" target="_blank">Lijiang</a>
+            <a href="https://chinaexploration.com/kunming-tours/" target="_blank">Kunming</a>
+            <a href="https://chinaexploration.com/shangrila-tours/" target="_blank">Shangrila</a>
+            <a href="https://chinaexploration.com/dali-tours/" target="_blank">Dali</a>
+            <a href="https://chinaexploration.com/guiyang-tours/" target="_blank">Guiyang</a>
+          </div>
+          <div class="dropdown-section">
+            <h4><span class="t t-en i">North & Northwest</span><span class="t t-es i">Norte y Noroeste</span><span class="t t-ru i">Север и Северо-запад</span></h4>
+            <a href="https://chinaexploration.com/xian-tours/" target="_blank">Xi'an</a>
+            <a href="https://chinaexploration.com/Datong-Tours/" target="_blank">Datong</a>
+            <a href="https://chinaexploration.com/Lanzhou-tours/" target="_blank">Lanzhou</a>
+            <a href="https://chinaexploration.com/Urumqi-Tours/" target="_blank">Urumqi</a>
+            <a href="https://chinaexploration.com/hohhot-tours/" target="_blank">Hohhot</a>
+            <a href="https://chinaexploration.com/Xining-tours/" target="_blank">Xining</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#customize">
+          <span class="t t-en i">Customize Trip</span>
+          <span class="t t-es i">Viaje a Medida</span>
+          <span class="t t-ru i">Индивидуальный тур</span>
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#guide">
+          <span class="t t-en i">Travel Guide ▾</span>
+          <span class="t t-es i">Guía de Viaje ▾</span>
+          <span class="t t-ru i">Путеводитель ▾</span>
+        </a>
+        <div class="dropdown">
+          <a href="https://chinaexploration.com/TravelTips/" target="_blank"><span class="t t-en i">Travel to China</span><span class="t t-es i">Viajar a China</span><span class="t t-ru i">Поездка в Китай</span></a>
+          <a href="https://chinaexploration.com/Customer_Center/China_Visa_and_Permit/" target="_blank"><span class="t t-en i">Visa & Permit</span><span class="t t-es i">Visado y Permisos</span><span class="t t-ru i">Виза и разрешения</span></a>
+          <a href="https://chinaexploration.com/TopAttractions/" target="_blank"><span class="t t-en i">Top Attractions</span><span class="t t-es i">Principales Atracciones</span><span class="t t-ru i">Главные достопримечательности</span></a>
+          <a href="https://chinaexploration.com/ChineseCulture/" target="_blank"><span class="t t-en i">Chinese Culture</span><span class="t t-es i">Cultura China</span><span class="t t-ru i">Китайская культура</span></a>
+          <a href="https://chinaexploration.com/ChinaMap/" target="_blank"><span class="t t-en i">China Maps</span><span class="t t-es i">Mapas de China</span><span class="t t-ru i">Карты Китая</span></a>
+          <a href="https://chinaexploration.com/Customer_Center/FAQS/" target="_blank"><span class="t t-en i">FAQs</span><span class="t t-es i">Preguntas Frecuentes</span><span class="t t-ru i">Частые вопросы</span></a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#about">
+          <span class="t t-en i">About Us ▾</span>
+          <span class="t t-es i">Sobre Nosotros ▾</span>
+          <span class="t t-ru i">О нас ▾</span>
+        </a>
+        <div class="dropdown">
+          <a href="#contact"><span class="t t-en i">Contact Us</span><span class="t t-es i">Contacto</span><span class="t t-ru i">Связаться с нами</span></a>
+          <a href="https://chinaexploration.com/About/Our_Team/" target="_blank"><span class="t t-en i">Our Team</span><span class="t t-es i">Nuestro Equipo</span><span class="t t-ru i">Наша команда</span></a>
+          <a href="https://chinaexploration.com/About/Our_Glory/" target="_blank"><span class="t t-en i">Our Glory</span><span class="t t-es i">Nuestros Logros</span><span class="t t-ru i">Наши достижения</span></a>
+          <a href="https://chinaexploration.com/Feedback/" target="_blank"><span class="t t-en i">Feedback</span><span class="t t-es i">Opiniones</span><span class="t t-ru i">Отзывы</span></a>
+          <a href="https://chinaexploration.com/TravelStories/" target="_blank"><span class="t t-en i">Travel Stories</span><span class="t t-es i">Historias de Viaje</span><span class="t t-ru i">Истории путешествий</span></a>
+          <a href="https://chinaexploration.com/videos/index.html" target="_blank"><span class="t t-en i">Travel Videos</span><span class="t t-es i">Vídeos de Viaje</span><span class="t t-ru i">Видео о путешествиях</span></a>
+        </div>
+      </li>
+
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      <span class="t t-en i">Plan Your Trip</span>
+      <span class="t t-es i">Planifica tu Viaje</span>
+      <span class="t t-ru i">Спланировать тур</span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="eyebrow">
+      <span class="t t-en i">Pioneer of China Adventure Tours Since 1996 · Chengdu</span>
+      <span class="t t-es i">Pioneros del Turismo de Aventura en China desde 1996 · Chengdu</span>
+      <span class="t t-ru i">Пионер приключенческого туризма в Китае с 1996 года · Чэнду</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="t t-en b">Discover China <em>beyond</em> the guidebook</span>
+      <span class="t t-es b">Descubre China <em>más allá</em> de la guía</span>
+      <span class="t t-ru b">Откройте Китай <em>за пределами</em> путеводителя</span>
+    </h1>
+    <p class="hero-sub">
+      <span class="t t-en i">Private customised tours, off-road overland adventures, MICE events and school tours across all of China — tailor-made for you.</span>
+      <span class="t t-es i">Tours privados a medida, aventuras todo terreno, eventos MICE y tours educativos por toda China — diseñados especialmente para ti.</span>
+      <span class="t t-ru i">Индивидуальные туры, внедорожные экспедиции, MICE-мероприятия и образовательные туры по всему Китаю — созданные специально для вас.</span>
+    </p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('tours').scrollIntoView({behavior:'smooth'})">
+        <span class="t t-en i">Browse Tours</span>
+        <span class="t t-es i">Ver Tours</span>
+        <span class="t t-ru i">Смотреть туры</span>
+      </button>
+      <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        <span class="t t-en i">Talk to Us</span>
+        <span class="t t-es i">Contáctanos</span>
+        <span class="t t-ru i">Связаться</span>
+      </button>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-bg"></div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">30+</span>
+        <span class="stat-label"><span class="t t-en i">Years Experience</span><span class="t t-es i">Años de Experiencia</span><span class="t t-ru i">Лет опыта</span></span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">50+</span>
+        <span class="stat-label"><span class="t t-en i">Destinations</span><span class="t t-es i">Destinos</span><span class="t t-ru i">Направлений</span></span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label"><span class="t t-en i">Custom Tours</span><span class="t t-es i">Tours a Medida</span><span class="t t-ru i">Индивидуальных</span></span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">24h</span>
+        <span class="stat-label"><span class="t t-en i">Response Time</span><span class="t t-es i">Tiempo de Respuesta</span><span class="t t-ru i">Время ответа</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<div class="search-bar" id="customize">
+  <div class="search-inner">
+    <div class="search-group">
+      <label><span class="t t-en i">Destination</span><span class="t t-es i">Destino</span><span class="t t-ru i">Направление</span></label>
+      <select>
+        <option>All Destinations / Todos / Все</option>
+        <option>Beijing</option><option>Shanghai</option><option>Chengdu / Sichuan</option>
+        <option>Tibet / Lhasa</option><option>Guilin</option><option>Zhangjiajie</option>
+        <option>Yunnan / Lijiang</option><option>Xi'an</option><option>Chongqing</option>
+      </select>
+    </div>
+    <div class="search-group">
+      <label><span class="t t-en i">Tour Type</span><span class="t t-es i">Tipo de Tour</span><span class="t t-ru i">Тип тура</span></label>
+      <select>
+        <option>All Types / Todos / Все</option>
+        <option>Classic & Sightseeing</option>
+        <option>Adventure & Trekking</option>
+        <option>Culture & Folklore</option>
+        <option>MICE & Business</option>
+        <option>School & Education</option>
+        <option>Family Tour</option>
+        <option>Honeymoon</option>
+      </select>
+    </div>
+    <div class="search-group">
+      <label><span class="t t-en i">Duration</span><span class="t t-es i">Duración</span><span class="t t-ru i">Длительность</span></label>
+      <select>
+        <option>Any / Cualquiera / Любая</option>
+        <option>1–3 days</option><option>4–6 days</option>
+        <option>7–10 days</option><option>10+ days</option>
+      </select>
+    </div>
+    <button class="search-btn">
+      <span class="t t-en i">Search</span>
+      <span class="t t-es i">Buscar</span>
+      <span class="t t-ru i">Найти</span>
+    </button>
+  </div>
+</div>
+
+<!-- FEATURE STRIP -->
+<div class="feature-strip">
+  <div class="feature-item">
+    <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg></div>
+    <div>
+      <div class="feature-title"><span class="t t-en i">Overland & Off-road</span><span class="t t-es i">Todoterreno</span><span class="t t-ru i">Внедорожные туры</span></div>
+      <div class="feature-sub"><span class="t t-en i">Remote 4WD expeditions</span><span class="t t-es i">Expediciones 4x4 remotas</span><span class="t t-ru i">Экспедиции на джипах</span></div>
+    </div>
+  </div>
+  <div class="feature-item">
+    <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M8 3L4 8h16l-4-5M12 8v13M8 21h8"/></svg></div>
+    <div>
+      <div class="feature-title"><span class="t t-en i">Trekking & Hiking</span><span class="t t-es i">Trekking y Senderismo</span><span class="t t-ru i">Треккинг и походы</span></div>
+      <div class="feature-sub"><span class="t t-en i">Tibet, Sichuan, Zhangjiajie</span><span class="t t-es i">Tíbet, Sichuan, Zhangjiajie</span><span class="t t-ru i">Тибет, Сычуань, Чжанцзяцзе</span></div>
+    </div>
+  </div>
+  <div class="feature-item">
+    <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3C8 3 5 6 5 10c0 5 7 11 7 11s7-6 7-11c0-4-3-7-7-7zm0 9a2 2 0 100-4 2 2 0 000 4z"/></svg></div>
+    <div>
+      <div class="feature-title"><span class="t t-en i">School & Education</span><span class="t t-es i">Tours Educativos</span><span class="t t-ru i">Образовательные туры</span></div>
+      <div class="feature-sub"><span class="t t-en i">Universities & student groups</span><span class="t t-es i">Universidades y grupos estudiantiles</span><span class="t t-ru i">Университеты и студенческие группы</span></div>
+    </div>
+  </div>
+  <div class="feature-item">
+    <div class="feature-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+    <div>
+      <div class="feature-title"><span class="t t-en i">MICE & Events</span><span class="t t-es i">MICE y Eventos</span><span class="t t-ru i">MICE и мероприятия</span></div>
+      <div class="feature-sub"><span class="t t-en i">Conferences & incentive travel</span><span class="t t-es i">Congresos y viajes de incentivo</span><span class="t t-ru i">Конференции и инсентив-туры</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- TOURS -->
+<div id="tours" style="background:var(--gray-100);padding:1px 0">
+<div class="section">
+  <div class="section-label"><span class="t t-en i">Popular Tours</span><span class="t t-es i">Tours Populares</span><span class="t t-ru i">Популярные туры</span></div>
+  <div class="section-title"><span class="t t-en i">Where will you go?</span><span class="t t-es i">¿Adónde quieres ir?</span><span class="t t-ru i">Куда вы отправитесь?</span></div>
+  <div class="tours-grid">
+
+    <div class="tour-card">
+      <div class="tour-img" style="background-image:url('https://www.chinaexploration.com/uploads/251201/30-2512011310514K.jpg')">
+        <div class="tour-tag"><span class="t t-en i">ADVENTURE</span><span class="t t-es i">AVENTURA</span><span class="t t-ru i">ПРИКЛЮЧЕНИЯ</span></div>
+      </div>
+      <div class="tour-body">
+        <div class="tour-name"><span class="t t-en i">Sichuan & Tibet Overland</span><span class="t t-es i">Todoterreno Sichuan y Tíbet</span><span class="t t-ru i">Сычуань и Тибет: внедорожный тур</span></div>
+        <div class="tour-desc"><span class="t t-en i">4WD expedition from Chengdu through Kham to Lhasa on epic high-altitude roads.</span><span class="t t-es i">Expedición 4x4 de Chengdu a Lhasa por las épicas carreteras de gran altitud.</span><span class="t t-ru i">Джип-экспедиция из Чэнду через Кхам в Лхасу по высокогорным дорогам.</span></div>
+        <div class="tour-footer">
+          <span class="tour-duration">14 <span class="t t-en i">days</span><span class="t t-es i">días</span><span class="t t-ru i">дней</span></span>
+          <span class="tour-price">From $2,480</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour-card">
+      <div class="tour-img" style="background-image:url('https://www.chinaexploration.com/uploads/allimg/251208/29-25120QST1D5.jpg')">
+        <div class="tour-tag"><span class="t t-en i">CLASSIC</span><span class="t t-es i">CLÁSICO</span><span class="t t-ru i">КЛАССИКА</span></div>
+      </div>
+      <div class="tour-body">
+        <div class="tour-name"><span class="t t-en i">Classic China Highlights</span><span class="t t-es i">Grandes Ciudades de China</span><span class="t t-ru i">Лучшее Китая: классический тур</span></div>
+        <div class="tour-desc"><span class="t t-en i">Beijing, Xi'an, Chengdu and Shanghai — China's four iconic cities in one journey.</span><span class="t t-es i">Pekín, Xi'an, Chengdu y Shanghái — las cuatro ciudades icónicas de China en un viaje.</span><span class="t t-ru i">Пекин, Сиань, Чэнду и Шанхай — четыре легендарных города Китая в одном путешествии.</span></div>
+        <div class="tour-footer">
+          <span class="tour-duration">10 <span class="t t-en i">days</span><span class="t t-es i">días</span><span class="t t-ru i">дней</span></span>
+          <span class="tour-price">From $1,570</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour-card">
+      <div class="tour-img" style="background-image:url('https://www.chinaexploration.com/uploads/allimg/251208/29-25120QQR1128.jpg')">
+        <div class="tour-tag"><span class="t t-en i">TREKKING</span><span class="t t-es i">TREKKING</span><span class="t t-ru i">ТРЕККИНГ</span></div>
+      </div>
+      <div class="tour-body">
+        <div class="tour-name"><span class="t t-en i">Zhangjiajie Forest Trek</span><span class="t t-es i">Trekking en Zhangjiajie</span><span class="t t-ru i">Треккинг в Чжанцзяцзе</span></div>
+        <div class="tour-desc"><span class="t t-en i">Explore the floating mountain pillars that inspired Avatar's Pandora landscape.</span><span class="t t-es i">Explora los pilares de montaña flotantes que inspiraron el paisaje de Pandora en Avatar.</span><span class="t t-ru i">Исследуйте парящие горные колонны, вдохновившие создателей ландшафта Пандоры в «Аватаре».</span></div>
+        <div class="tour-footer">
+          <span class="tour-duration">8 <span class="t t-en i">days</span><span class="t t-es i">días</span><span class="t t-ru i">дней</span></span>
+          <span class="tour-price">From $1,290</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour-card">
+      <div class="tour-img" style="background-image:url('https://www.chinaexploration.com/uploads/allimg/251208/29-25120QQA5108.jpg')">
+        <div class="tour-tag"><span class="t t-en i">YANGTZE</span><span class="t t-es i">YANGTSÉ</span><span class="t t-ru i">ЯНЦЗЫ</span></div>
+      </div>
+      <div class="tour-body">
+        <div class="tour-name"><span class="t t-en i">Yangtze River Cruise</span><span class="t t-es i">Crucero por el Río Yangtsé</span><span class="t t-ru i">Круиз по реке Янцзы</span></div>
+        <div class="tour-desc"><span class="t t-en i">Sail through the Three Gorges on a luxury cruise from Chongqing to Yichang.</span><span class="t t-es i">Navega por las Tres Gargantas en un crucero de lujo de Chongqing a Yichang.</span><span class="t t-ru i">Круиз через Три ущелья на роскошном теплоходе из Чунцина в Ичан.</span></div>
+        <div class="tour-footer">
+          <span class="tour-duration">5 <span class="t t-en i">days</span><span class="t t-es i">días</span><span class="t t-ru i">дней</span></span>
+          <span class="tour-price">From $890</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour-card">
+      <div class="tour-img" style="background-image:url('https://www.chinaexploration.com/uploads/190806/24-1ZP6104944463.jpg')">
+        <div class="tour-tag"><span class="t t-en i">FAMILY</span><span class="t t-es i">FAMILIA</span><span class="t t-ru i">СЕМЬЯ</span></div>
+      </div>
+      <div class="tour-body">
+        <div class="tour-name"><span class="t t-en i">Panda & Chengdu Family Tour</span><span class="t t-es i">Tour Familiar: Pandas y Chengdu</span><span class="t t-ru i">Семейный тур: Панды и Чэнду</span></div>
+        <div class="tour-desc"><span class="t t-en i">Meet giant pandas, explore Sichuan cuisine and the Leshan Giant Buddha.</span><span class="t t-es i">Conoce pandas gigantes, explora la cocina de Sichuan y el Buda Gigante de Leshan.</span><span class="t t-ru i">Встреча с пандами, сычуаньская кухня и гигантский Будда в Лэшане.</span></div>
+        <div class="tour-footer">
+          <span class="tour-duration">6 <span class="t t-en i">days</span><span class="t t-es i">días</span><span class="t t-ru i">дней</span></span>
+          <span class="tour-price">From $1,080</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour-card">
+      <div class="tour-img" style="background-image:url('https://www.chinaexploration.com/uploads/190806/24-1ZP6103KKG.jpg')">
+        <div class="tour-tag"><span class="t t-en i">CULTURE</span><span class="t t-es i">CULTURA</span><span class="t t-ru i">КУЛЬТУРА</span></div>
+      </div>
+      <div class="tour-body">
+        <div class="tour-name"><span class="t t-en i">Yunnan Culture & Nature</span><span class="t t-es i">Cultura y Naturaleza en Yunnan</span><span class="t t-ru i">Культура и природа Юньнани</span></div>
+        <div class="tour-desc"><span class="t t-en i">Lijiang old town, Shangrila grasslands, Dali Bai culture and Tiger Leaping Gorge.</span><span class="t t-es i">Ciudad antigua de Lijiang, praderas de Shangrila, cultura Bai de Dali y el Desfiladero del Tigre.</span><span class="t t-ru i">Старый город Лицзян, луга Шангрилы, культура Бай в Дали и ущелье Прыгающего Тигра.</span></div>
+        <div class="tour-footer">
+          <span class="tour-duration">10 <span class="t t-en i">days</span><span class="t t-es i">días</span><span class="t t-ru i">дней</span></span>
+          <span class="tour-price">From $1,380</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <a href="https://chinaexploration.com/China-Tours/" class="view-all" target="_blank">
+    <span class="t t-en i">View all tours →</span>
+    <span class="t t-es i">Ver todos los tours →</span>
+    <span class="t t-ru i">Все туры →</span>
+  </a>
+</div>
+</div>
+
+<!-- ADVENTURE -->
+<div id="adventure">
+<div class="section">
+  <div class="section-label"><span class="t t-en i">Specialty Tours</span><span class="t t-es i">Tours Especializados</span><span class="t t-ru i">Специальные туры</span></div>
+  <div class="section-title"><span class="t t-en i">Adventure & Themed Tours</span><span class="t t-es i">Tours de Aventura y Temáticos</span><span class="t t-ru i">Приключенческие и тематические туры</span></div>
+  <div class="adventure-grid">
+    <a href="https://chinaexploration.com/Overland/" class="adv-card" target="_blank">
+      <div class="adv-img" style="background-image:url('https://www.chinaexploration.com/uploads/251201/30-251201132A5547.jpg')"></div>
+      <div class="adv-body">
+        <div class="adv-name"><span class="t t-en i">Overland Off-road</span><span class="t t-es i">Todoterreno</span><span class="t t-ru i">Внедорожные туры</span></div>
+        <div class="adv-sub"><span class="t t-en i">4WD to remote China</span><span class="t t-es i">4x4 por la China remota</span><span class="t t-ru i">Джипы в отдалённые районы</span></div>
+      </div>
+    </a>
+    <a href="https://chinaexploration.com/CulturalExploration/" class="adv-card" target="_blank">
+      <div class="adv-img" style="background-image:url('https://www.chinaexploration.com/uploads/190806/24-1ZP611002R63.jpg')"></div>
+      <div class="adv-body">
+        <div class="adv-name"><span class="t t-en i">Culture & Folklore</span><span class="t t-es i">Cultura y Folclore</span><span class="t t-ru i">Культура и фольклор</span></div>
+        <div class="adv-sub"><span class="t t-en i">Ethnic minorities & traditions</span><span class="t t-es i">Minorías étnicas y tradiciones</span><span class="t t-ru i">Этнические меньшинства</span></div>
+      </div>
+    </a>
+    <a href="https://chinaexploration.com/Wildlife/" class="adv-card" target="_blank">
+      <div class="adv-img" style="background-image:url('https://www.chinaexploration.com/uploads/190806/24-1ZP6110K3a6.jpg')"></div>
+      <div class="adv-body">
+        <div class="adv-name"><span class="t t-en i">Wildlife Exploration</span><span class="t t-es i">Exploración de Fauna</span><span class="t t-ru i">Дикая природа</span></div>
+        <div class="adv-sub"><span class="t t-en i">Pandas, snow leopards & more</span><span class="t t-es i">Pandas, leopardos de las nieves y más</span><span class="t t-ru i">Панды, снежные барсы и другие</span></div>
+      </div>
+    </a>
+    <a href="https://chinaexploration.com/Trekking/" class="adv-card" target="_blank">
+      <div class="adv-img" style="background-image:url('https://www.chinaexploration.com/uploads/190806/24-1ZP6111115311.jpg')"></div>
+      <div class="adv-body">
+        <div class="adv-name"><span class="t t-en i">Trekking & Hiking</span><span class="t t-es i">Trekking y Senderismo</span><span class="t t-ru i">Треккинг и походы</span></div>
+        <div class="adv-sub"><span class="t t-en i">Great Wall to Tibet plateau</span><span class="t t-es i">De la Gran Muralla al Tíbet</span><span class="t t-ru i">От Великой стены до Тибета</span></div>
+      </div>
+    </a>
+    <a href="https://chinaexploration.com/China-Ecotour/" class="adv-card" target="_blank">
+      <div class="adv-img" style="background-image:url('https://www.chinaexploration.com/uploads/190806/24-1ZP611132V30.jpg')"></div>
+      <div class="adv-body">
+        <div class="adv-name"><span class="t t-en i">Eco-Tour</span><span class="t t-es i">Ecoturismo</span><span class="t t-ru i">Экотуризм</span></div>
+        <div class="adv-sub"><span class="t t-en i">Nature reserves & national parks</span><span class="t t-es i">Reservas naturales y parques</span><span class="t t-ru i">Заповедники и нацпарки</span></div>
+      </div>
+    </a>
+    <a href="https://chinaexploration.com/china-business-travel/" class="adv-card" target="_blank">
+      <div class="adv-img" style="background-image:url('https://www.chinaexploration.com/uploads/190806/24-1ZP6111505V0.jpg')"></div>
+      <div class="adv-body">
+        <div class="adv-name"><span class="t t-en i">MICE & Events</span><span class="t t-es i">MICE y Eventos</span><span class="t t-ru i">MICE и мероприятия</span></div>
+        <div class="adv-sub"><span class="t t-en i">Conferences & incentive travel</span><span class="t t-es i">Congresos y viajes incentivo</span><span class="t t-ru i">Конференции и инсентив-туры</span></div>
+      </div>
+    </a>
+    <a href="https://chinaexploration.com/Adventure_Tours/School_and_Education_Tours/" class="adv-card" target="_blank">
+      <div class="adv-img" style="background-image:url('https://www.chinaexploration.com/uploads/190806/24-1ZP6111K4916.jpg')"></div>
+      <div class="adv-body">
+        <div class="adv-name"><span class="t t-en i">School & Education</span><span class="t t-es i">Tours Educativos</span><span class="t t-ru i">Образовательные туры</span></div>
+        <div class="adv-sub"><span class="t t-en i">Cultural exchange programs</span><span class="t t-es i">Programas de intercambio cultural</span><span class="t t-ru i">Программы культурного обмена</span></div>
+      </div>
+    </a>
+    <a href="https://chinaexploration.com/Adventure_Tours/China_Honeymoon_Tour/" class="adv-card" target="_blank">
+      <div class="adv-img" style="background-image:url('https://www.chinaexploration.com/uploads/190806/24-1ZP6103Qb38.jpg')"></div>
+      <div class="adv-body">
+        <div class="adv-name"><span class="t t-en i">Honeymoon Tours</span><span class="t t-es i">Luna de Miel</span><span class="t t-ru i">Туры для молодожёнов</span></div>
+        <div class="adv-sub"><span class="t t-en i">Romantic destinations in China</span><span class="t t-es i">Destinos románticos en China</span><span class="t t-ru i">Романтические направления Китая</span></div>
+      </div>
+    </a>
+  </div>
+</div>
+</div>
+
+<!-- DESTINATIONS -->
+<div id="destinations" style="background:var(--gray-100);padding:1px 0">
+<div class="section">
+  <div class="section-label"><span class="t t-en i">All Destinations</span><span class="t t-es i">Todos los Destinos</span><span class="t t-ru i">Все направления</span></div>
+  <div class="section-title"><span class="t t-en i">Explore China city by city</span><span class="t t-es i">Explora China ciudad a ciudad</span><span class="t t-ru i">Путешествие по городам Китая</span></div>
+  <div class="dest-grid">
+    <a href="https://chinaexploration.com/Beijing-Tours/" class="dest-chip" target="_blank">Beijing</a>
+    <a href="https://chinaexploration.com/Shanghai-Tour/" class="dest-chip" target="_blank">Shanghai</a>
+    <a href="https://chinaexploration.com/chengdu-tour/" class="dest-chip" target="_blank">Chengdu</a>
+    <a href="https://chinaexploration.com/Tibet-Tours/" class="dest-chip" target="_blank">Tibet</a>
+    <a href="https://chinaexploration.com/guilin-tours/" class="dest-chip" target="_blank">Guilin</a>
+    <a href="https://chinaexploration.com/Zhangjiajie-Tours/" class="dest-chip" target="_blank">Zhangjiajie</a>
+    <a href="https://chinaexploration.com/xian-tours/" class="dest-chip" target="_blank">Xi'an</a>
+    <a href="https://chinaexploration.com/chongqing-tours/" class="dest-chip" target="_blank">Chongqing</a>
+    <a href="https://chinaexploration.com/lijiang-tours/" class="dest-chip" target="_blank">Lijiang</a>
+    <a href="https://chinaexploration.com/kunming-tours/" class="dest-chip" target="_blank">Kunming</a>
+    <a href="https://chinaexploration.com/shangrila-tours/" class="dest-chip" target="_blank">Shangrila</a>
+    <a href="https://chinaexploration.com/dali-tours/" class="dest-chip" target="_blank">Dali</a>
+    <a href="https://chinaexploration.com/hangzhou-tours/" class="dest-chip" target="_blank">Hangzhou</a>
+    <a href="https://chinaexploration.com/xiamen-tours/" class="dest-chip" target="_blank">Xiamen</a>
+    <a href="https://chinaexploration.com/huangshan-tours/" class="dest-chip" target="_blank">Huangshan</a>
+    <a href="https://chinaexploration.com/hongkong-tours/" class="dest-chip" target="_blank">Hong Kong</a>
+    <a href="https://chinaexploration.com/guiyang-tours/" class="dest-chip" target="_blank">Guiyang</a>
+    <a href="https://chinaexploration.com/Lanzhou-tours/" class="dest-chip" target="_blank">Lanzhou</a>
+    <a href="https://chinaexploration.com/Urumqi-Tours/" class="dest-chip" target="_blank">Urumqi</a>
+    <a href="https://chinaexploration.com/hohhot-tours/" class="dest-chip" target="_blank">Hohhot</a>
+    <a href="https://chinaexploration.com/Xining-tours/" class="dest-chip" target="_blank">Xining</a>
+    <a href="https://chinaexploration.com/pingyao-tours/" class="dest-chip" target="_blank">Pingyao</a>
+    <a href="https://chinaexploration.com/Datong-Tours/" class="dest-chip" target="_blank">Datong</a>
+    <a href="https://chinaexploration.com/luoyang-tours/" class="dest-chip" target="_blank">Luoyang</a>
+  </div>
+</div>
+</div>
+
+<!-- MICE -->
+<div id="mice" class="mice-section">
+  <div class="mice-inner">
+    <div>
+      <div class="mice-label"><span class="t t-en i">For Groups & Businesses</span><span class="t t-es i">Para Grupos y Empresas</span><span class="t t-ru i">Для групп и компаний</span></div>
+      <h2 class="mice-title"><span class="t t-en i">MICE & Conference Handling</span><span class="t t-es i">MICE y Gestión de Congresos</span><span class="t t-ru i">MICE и организация конференций</span></h2>
+      <p class="mice-sub"><span class="t t-en i">Full-service incentive travel, conferences, and corporate events throughout China. We handle every detail so you focus on your people and goals.</span><span class="t t-es i">Servicio completo de viajes de incentivo, congresos y eventos corporativos en toda China. Nos ocupamos de cada detalle.</span><span class="t t-ru i">Полный комплекс услуг: инсентив-туры, конференции и корпоративные мероприятия по всему Китаю. Мы берём на себя каждую деталь.</span></p>
+      <div class="mice-features">
+        <div class="mice-feature"><div class="mice-dot"></div><span class="t t-en i">Venue sourcing & hotel room blocks</span><span class="t t-es i">Selección de espacios y bloques de hotel</span><span class="t t-ru i">Подбор площадок и гостиничные блоки</span></div>
+        <div class="mice-feature"><div class="mice-dot"></div><span class="t t-en i">Airport transfers & ground transport</span><span class="t t-es i">Traslados y transporte terrestre</span><span class="t t-ru i">Трансферы и наземный транспорт</span></div>
+        <div class="mice-feature"><div class="mice-dot"></div><span class="t t-en i">Team-building & cultural experiences</span><span class="t t-es i">Team building y experiencias culturales</span><span class="t t-ru i">Тимбилдинг и культурные программы</span></div>
+        <div class="mice-feature"><div class="mice-dot"></div><span class="t t-en i">Dedicated bilingual event coordinator</span><span class="t t-es i">Coordinador bilingüe dedicado</span><span class="t t-ru i">Выделенный двуязычный координатор</span></div>
+        <div class="mice-feature"><div class="mice-dot"></div><span class="t t-en i">Government & industry connections</span><span class="t t-es i">Conexiones con el gobierno e industria</span><span class="t t-ru i">Связи с властями и отраслью</span></div>
+      </div>
+      <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        <span class="t t-en i">Request a MICE Quote</span>
+        <span class="t t-es i">Solicitar Presupuesto MICE</span>
+        <span class="t t-ru i">Запросить коммерческое предложение</span>
+      </button>
+    </div>
+    <div class="mice-cards-grid">
+      <div class="mice-card">
+        <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+        <div class="mice-card-label"><span class="t t-en i">Groups 10–500+</span><span class="t t-es i">Grupos de 10 a 500+</span><span class="t t-ru i">Группы от 10 до 500+</span></div>
+      </div>
+      <div class="mice-card">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <div class="mice-card-label"><span class="t t-en i">End-to-end planning</span><span class="t t-es i">Planificación integral</span><span class="t t-ru i">Полный цикл планирования</span></div>
+      </div>
+      <div class="mice-card">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        <div class="mice-card-label"><span class="t t-en i">Bilingual support</span><span class="t t-es i">Soporte bilingüe</span><span class="t t-ru i">Двуязычная поддержка</span></div>
+      </div>
+      <div class="mice-card">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <div class="mice-card-label"><span class="t t-en i">Licensed & insured</span><span class="t t-es i">Con licencia y seguro</span><span class="t t-ru i">Лицензия и страховка</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<div style="background:var(--gray-100);padding:1px 0">
+<div class="section">
+  <div class="section-label"><span class="t t-en i">Why China Exploration</span><span class="t t-es i">¿Por qué China Exploration?</span><span class="t t-ru i">Почему China Exploration</span></div>
+  <div class="section-title"><span class="t t-en i">Trusted for 30 years</span><span class="t t-es i">30 años de confianza</span><span class="t t-ru i">30 лет доверия</span></div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-num">01</div>
+      <div class="why-title"><span class="t t-en i">Firmly reliable</span><span class="t t-es i">Totalmente fiable</span><span class="t t-ru i">Надёжная репутация</span></div>
+      <div class="why-text"><span class="t t-en i">Not a new startup — an experienced team with 30 years of history, company assets, and social responsibility.</span><span class="t t-es i">No somos una startup nueva, sino un equipo con 30 años de historia, activos empresariales y responsabilidad social.</span><span class="t t-ru i">Не стартап, а опытная команда с 30-летней историей, активами компании и социальной ответственностью.</span></div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">02</div>
+      <div class="why-title"><span class="t t-en i">Everything under control</span><span class="t t-es i">Todo bajo control</span><span class="t t-ru i">Всё под контролем</span></div>
+      <div class="why-text"><span class="t t-en i">Full system of sales, operations, and quality supervision with stable suppliers of hotels, vehicles, and meals.</span><span class="t t-es i">Sistema completo de ventas, operaciones y supervisión de calidad con proveedores estables de hoteles, vehículos y comidas.</span><span class="t t-ru i">Полная система продаж, операций и контроля качества со стабильными поставщиками отелей, транспорта и питания.</span></div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">03</div>
+      <div class="why-title"><span class="t t-en i">Industry connections</span><span class="t t-es i">Conexiones en el sector</span><span class="t t-ru i">Отраслевые связи</span></div>
+      <div class="why-text"><span class="t t-en i">Our close ties with government and industry open doors that other agencies simply cannot — especially for in-depth cultural exchange.</span><span class="t t-es i">Nuestros lazos con el gobierno y la industria abren puertas que otras agencias no pueden, especialmente para el intercambio cultural profundo.</span><span class="t t-ru i">Тесные связи с властями и отраслью открывают двери, недоступные другим агентствам — особенно для глубокого культурного обмена.</span></div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">04</div>
+      <div class="why-title"><span class="t t-en i">Honest pricing</span><span class="t t-es i">Precios transparentes</span><span class="t t-ru i">Честные цены</span></div>
+      <div class="why-text"><span class="t t-en i">We aim for 100 years of business, not quick profit. We charge reasonably for long-standing friendship and repeat clients.</span><span class="t t-es i">Apostamos por 100 años de negocio, no por ganancias rápidas. Cobramos de forma razonable por una amistad duradera.</span><span class="t t-ru i">Нацелены на 100 лет работы, а не на быструю прибыль. Честные цены ради долгосрочного партнёрства.</span></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ABOUT -->
+<div id="about">
+<div class="about-section">
+  <div>
+    <div class="section-label"><span class="t t-en i">About Us</span><span class="t t-es i">Sobre Nosotros</span><span class="t t-ru i">О нас</span></div>
+    <h2 class="section-title"><span class="t t-en i">Welcome to China Exploration</span><span class="t t-es i">Bienvenido a China Exploration</span><span class="t t-ru i">Добро пожаловать в China Exploration</span></h2>
+    <p style="font-size:14px;color:var(--gray-600);line-height:1.8;margin-bottom:1rem">
+      <span class="t t-en i">China Exploration is the official brand of <strong>Chengdu Jason Tour Co. Ltd</strong>, a government-licensed travel agency. We are pioneers of China adventure tours, having started in 1996 as one of the earliest adventure tour operators in the country.</span>
+      <span class="t t-es i">China Exploration es la marca oficial de <strong>Chengdu Jason Tour Co. Ltd</strong>, agencia de viajes con licencia gubernamental. Somos pioneros del turismo de aventura en China desde 1996, uno de los primeros operadores especializados del país.</span>
+      <span class="t t-ru i">China Exploration — официальный бренд <strong>Chengdu Jason Tour Co. Ltd</strong>, туристического агентства с государственной лицензией. Мы — пионеры приключенческого туризма в Китае с 1996 года, одни из первых специализированных операторов страны.</span>
+    </p>
+    <p style="font-size:14px;color:var(--gray-600);line-height:1.8;margin-bottom:1rem">
+      <span class="t t-en i">Our director, <strong>Mr. Jason Huang</strong>, was the Olympic Torch Bearer of the 2008 Beijing Games, Vice President of the Sichuan Association of Travel Service, and Think Tank of Chengdu Municipal Government.</span>
+      <span class="t t-es i">Nuestro director, <strong>Sr. Jason Huang</strong>, fue portador de la antorcha olímpica en los Juegos de Pekín 2008, Vicepresidente de la Asociación de Viajes de Sichuan y miembro del Think Tank del gobierno municipal de Chengdu.</span>
+      <span class="t t-ru i">Наш директор, <strong>г-н Джейсон Хуан</strong>, нёс олимпийский факел на Играх в Пекине 2008 года, является вице-президентом Ассоциации туристических услуг Сычуани и членом аналитического центра городского правительства Чэнду.</span>
+    </p>
+    <div class="about-awards">
+      <span class="award-badge">CATS Council Member</span>
+      <span class="award-badge">Top 10 Sichuan Tour Co. 2017–18</span>
+      <span class="award-badge">Olympic Torch Bearer 2008</span>
+      <span class="award-badge">Chengdu Gov. Think Tank</span>
+    </div>
+  </div>
+  <div class="about-img-grid">
+    <div class="about-img tall" style="background-image:url('https://www.chinaexploration.com/uploads/allimg/251217/29-25121G05941K8.jpg')"></div>
+    <div class="about-img" style="background-image:url('https://www.chinaexploration.com/uploads/allimg/250915/29-25091515060XJ.jpg')"></div>
+    <div class="about-img" style="background-image:url('https://www.chinaexploration.com/uploads/allimg/260327/29-26032GH341195.jpg')"></div>
+  </div>
+</div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div style="background:var(--gray-100);padding:1px 0">
+<div class="section">
+  <div class="section-label"><span class="t t-en i">What Travellers Say</span><span class="t t-es i">Lo Que Dicen los Viajeros</span><span class="t t-ru i">Отзывы путешественников</span></div>
+  <div class="section-title"><span class="t t-en i">Real reviews</span><span class="t t-es i">Opiniones reales</span><span class="t t-ru i">Настоящие отзывы</span></div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"The Tibet overland was everything we hoped for. Our guide knew every back road — we saw parts of China that most tourists never reach."</p>
+      <div class="testi-author">Mauritius</div>
+      <div class="testi-from">USA · Aug 2024</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"We've used China Exploration for three corporate retreats now. Professional, responsive, and they handle everything. We wouldn't go elsewhere."</p>
+      <div class="testi-author">Lisette & John Henzen</div>
+      <div class="testi-from">Netherlands · Corporate Group</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Incredible cultural immersion. Our school group of 40 students had the trip of a lifetime. Jason and the team were exceptional throughout."</p>
+      <div class="testi-author">Prof. Molla</div>
+      <div class="testi-from">USA / UK · School Group</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"The Yunnan tour was perfectly organised. Our guide spoke excellent English and was deeply knowledgeable about local culture and history."</p>
+      <div class="testi-author">Sarah & Mark T.</div>
+      <div class="testi-from">Australia · Private Tour</div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- TRAVEL GUIDE -->
+<div id="guide">
+<div class="section">
+  <div class="section-label"><span class="t t-en i">Travel Guide</span><span class="t t-es i">Guía de Viaje</span><span class="t t-ru i">Путеводитель</span></div>
+  <div class="section-title"><span class="t t-en i">Everything you need to know</span><span class="t t-es i">Todo lo que necesitas saber</span><span class="t t-ru i">Всё, что нужно знать</span></div>
+  <div class="guide-grid">
+    <a href="https://chinaexploration.com/TravelTips/" class="guide-card" target="_blank">
+      <div class="guide-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <div><div class="guide-name"><span class="t t-en i">Travel to China</span><span class="t t-es i">Viajar a China</span><span class="t t-ru i">Поездка в Китай</span></div><div class="guide-sub"><span class="t t-en i">Tips, safety & transport</span><span class="t t-es i">Consejos, seguridad y transporte</span><span class="t t-ru i">Советы, безопасность, транспорт</span></div></div>
+    </a>
+    <a href="https://chinaexploration.com/Customer_Center/China_Visa_and_Permit/" class="guide-card" target="_blank">
+      <div class="guide-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+      <div><div class="guide-name"><span class="t t-en i">Visa & Permit</span><span class="t t-es i">Visado y Permisos</span><span class="t t-ru i">Виза и разрешения</span></div><div class="guide-sub"><span class="t t-en i">Requirements & 144-hr visa-free</span><span class="t t-es i">Requisitos y 144h sin visado</span><span class="t t-ru i">Требования и 144-ч безвиз</span></div></div>
+    </a>
+    <a href="https://chinaexploration.com/TopAttractions/" class="guide-card" target="_blank">
+      <div class="guide-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+      <div><div class="guide-name"><span class="t t-en i">Top Attractions</span><span class="t t-es i">Principales Atracciones</span><span class="t t-ru i">Главные достопримечательности</span></div><div class="guide-sub"><span class="t t-en i">Must-see sites across China</span><span class="t t-es i">Lugares imprescindibles de China</span><span class="t t-ru i">Обязательные места Китая</span></div></div>
+    </a>
+    <a href="https://chinaexploration.com/ChineseCulture/" class="guide-card" target="_blank">
+      <div class="guide-icon"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div>
+      <div><div class="guide-name"><span class="t t-en i">Chinese Culture</span><span class="t t-es i">Cultura China</span><span class="t t-ru i">Китайская культура</span></div><div class="guide-sub"><span class="t t-en i">Customs, festivals & etiquette</span><span class="t t-es i">Costumbres, festivales y etiqueta</span><span class="t t-ru i">Традиции, праздники, этикет</span></div></div>
+    </a>
+    <a href="https://chinaexploration.com/NatureReserve/" class="guide-card" target="_blank">
+      <div class="guide-icon"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 19.82A1 1 0 004.71 21C8 19 10 17 12 12c1 4 3 7 7 9a1 1 0 00.94-1.76C16 16.5 15 12 17 8z"/></svg></div>
+      <div><div class="guide-name"><span class="t t-en i">Nature Reserves</span><span class="t t-es i">Reservas Naturales</span><span class="t t-ru i">Природные заповедники</span></div><div class="guide-sub"><span class="t t-en i">Parks & wildlife areas</span><span class="t t-es i">Parques y áreas de fauna</span><span class="t t-ru i">Парки и заповедники</span></div></div>
+    </a>
+    <a href="https://chinaexploration.com/CityGuide/" class="guide-card" target="_blank">
+      <div class="guide-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+      <div><div class="guide-name"><span class="t t-en i">City Guide</span><span class="t t-es i">Guía de Ciudades</span><span class="t t-ru i">Городской гид</span></div><div class="guide-sub"><span class="t t-en i">Local tips for every destination</span><span class="t t-es i">Consejos locales para cada destino</span><span class="t t-ru i">Местные советы для каждого города</span></div></div>
+    </a>
+    <a href="https://chinaexploration.com/ChinaMap/" class="guide-card" target="_blank">
+      <div class="guide-icon"><svg viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg></div>
+      <div><div class="guide-name"><span class="t t-en i">China Maps</span><span class="t t-es i">Mapas de China</span><span class="t t-ru i">Карты Китая</span></div><div class="guide-sub"><span class="t t-en i">Interactive travel maps</span><span class="t t-es i">Mapas de viaje interactivos</span><span class="t t-ru i">Интерактивные карты</span></div></div>
+    </a>
+    <a href="https://chinaexploration.com/Customer_Center/FAQS/" class="guide-card" target="_blank">
+      <div class="guide-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01"/></svg></div>
+      <div><div class="guide-name">FAQs</div><div class="guide-sub"><span class="t t-en i">Answers to common questions</span><span class="t t-es i">Respuestas a preguntas frecuentes</span><span class="t t-ru i">Ответы на частые вопросы</span></div></div>
+    </a>
+  </div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" style="background:var(--gray-100);padding:1px 0">
+<div class="contact-section">
+  <div class="contact-info">
+    <div class="section-label"><span class="t t-en i">Get in Touch</span><span class="t t-es i">Contáctanos</span><span class="t t-ru i">Свяжитесь с нами</span></div>
+    <h2><span class="t t-en i">Plan your China trip</span><span class="t t-es i">Planifica tu viaje a China</span><span class="t t-ru i">Спланируйте поездку в Китай</span></h2>
+    <p><span class="t t-en i">Tell us what you have in mind and we'll respond within 24 hours with a personalised proposal.</span><span class="t t-es i">Cuéntanos tu idea y responderemos en 24 horas con una propuesta personalizada.</span><span class="t t-ru i">Расскажите нам свои пожелания, и мы ответим в течение 24 часов с персональным предложением.</span></p>
+    <div class="contact-detail"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.05 9.82a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .96h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><span>+86-28-86270775</span></div>
+    <div class="contact-detail"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>info@chinaexploration.com</span></div>
+    <div class="contact-detail"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>35F Yangguang Business Center, Jinjiang District, Chengdu 610065, China</span></div>
+    <div class="contact-detail"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span><span class="t t-en i">Mon–Sat 9:00AM–6:00PM (GMT+8)</span><span class="t t-es i">Lun–Sáb 9:00–18:00 (GMT+8)</span><span class="t t-ru i">Пн–Сб 9:00–18:00 (GMT+8)</span></span></div>
+  </div>
+  <div>
+    <div class="section-label"><span class="t t-en i">Enquiry Form</span><span class="t t-es i">Formulario de Consulta</span><span class="t t-ru i">Форма запроса</span></div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:22px;margin-bottom:1.2rem"><span class="t t-en i">Send us a message</span><span class="t t-es i">Envíanos un mensaje</span><span class="t t-ru i">Напишите нам</span></h2>
+    <form class="contact-form" action="https://formspree.io/f/info@chinaexploration.com" method="POST">
+      <div class="form-row">
+        <div class="form-group">
+          <label><span class="t t-en i">Full Name *</span><span class="t t-es i">Nombre completo *</span><span class="t t-ru i">Полное имя *</span></label>
+          <input type="text" name="name" required>
+        </div>
+        <div class="form-group">
+          <label><span class="t t-en i">Email *</span><span class="t t-es i">Correo electrónico *</span><span class="t t-ru i">Электронная почта *</span></label>
+          <input type="email" name="email" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label><span class="t t-en i">Tour Type</span><span class="t t-es i">Tipo de tour</span><span class="t t-ru i">Тип тура</span></label>
+          <select name="tour_type">
+            <option>Private Custom Tour</option>
+            <option>MICE / Corporate Event</option>
+            <option>Adventure / Trekking</option>
+            <option>School / Education Tour</option>
+            <option>Yangtze Cruise</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label><span class="t t-en i">Group Size</span><span class="t t-es i">Tamaño del grupo</span><span class="t t-ru i">Размер группы</span></label>
+          <select name="group_size">
+            <option>1–2</option><option>3–5</option><option>6–10</option>
+            <option>11–20</option><option>21–50</option><option>50+</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label><span class="t t-en i">Destinations</span><span class="t t-es i">Destinos</span><span class="t t-ru i">Направления</span></label>
+        <input type="text" name="destinations" placeholder="e.g. Tibet, Yunnan, Sichuan">
+      </div>
+      <div class="form-group">
+        <label><span class="t t-en i">Message *</span><span class="t t-es i">Mensaje *</span><span class="t t-ru i">Сообщение *</span></label>
+        <textarea name="message" required></textarea>
+      </div>
+      <button type="submit" class="form-submit">
+        <span class="t t-en i">Send Enquiry →</span>
+        <span class="t t-es i">Enviar Consulta →</span>
+        <span class="t t-ru i">Отправить запрос →</span>
+      </button>
+    </form>
+  </div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">China <span>Exploration</span></div>
+        <p>Pioneer of China adventure tours since 1996. Chengdu Jason Tour Co. Ltd — government-licensed, trusted, and passionate about showing you the real China.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/ChinaExploration/" class="social-btn" target="_blank">f</a>
+          <a href="https://twitter.com/chengdutour" class="social-btn" target="_blank">t</a>
+          <a href="https://www.linkedin.com/company/china-exploration-tour/" class="social-btn" target="_blank">in</a>
+          <a href="https://www.pinterest.com/jasontour/" class="social-btn" target="_blank">p</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Popular Tours</h4>
+        <a href="https://chinaexploration.com/top-10-tours/" target="_blank">Top 10 China Tours</a>
+        <a href="https://chinaexploration.com/YangtzeCruise/" target="_blank">Yangtze Cruise</a>
+        <a href="https://chinaexploration.com/Tibet-Tours/" target="_blank">Tibet Tours</a>
+        <a href="https://chinaexploration.com/chengdu-tour/" target="_blank">Sichuan Tours</a>
+        <a href="https://chinaexploration.com/lijiang-tours/" target="_blank">Yunnan Tours</a>
+        <a href="https://chinaexploration.com/short-stay-tours/" target="_blank">Short Stay Tours</a>
+      </div>
+      <div class="footer-col">
+        <h4>Adventure</h4>
+        <a href="https://chinaexploration.com/Overland/" target="_blank">Overland Off-road</a>
+        <a href="https://chinaexploration.com/Trekking/" target="_blank">Trekking & Hiking</a>
+        <a href="https://chinaexploration.com/china-business-travel/" target="_blank">MICE & Events</a>
+        <a href="https://chinaexploration.com/Adventure_Tours/School_and_Education_Tours/" target="_blank">School Tours</a>
+        <a href="https://chinaexploration.com/Wildlife/" target="_blank">Wildlife Tours</a>
+        <a href="https://chinaexploration.com/China-Ecotour/" target="_blank">Eco-Tour</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="https://chinaexploration.com/About/" target="_blank">About Us</a>
+        <a href="https://chinaexploration.com/About/Our_Team/" target="_blank">Our Team</a>
+        <a href="https://chinaexploration.com/About/Our_Glory/" target="_blank">Our Glory</a>
+        <a href="https://chinaexploration.com/Feedback/" target="_blank">Feedback</a>
+        <a href="https://chinaexploration.com/TravelStories/" target="_blank">Travel Stories</a>
+        <a href="https://chinaexploration.com/About/Terms_And_Condition/" target="_blank">Terms & Conditions</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2003–2026 China Exploration (Chengdu Jason Tour Co. Ltd) · 蜀ICP05000963号</div>
+      <div>35F Yangguang Business Center, Jinjiang District, Chengdu 610065</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function setLang(lang) {
+  document.body.className = lang;
+  document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
